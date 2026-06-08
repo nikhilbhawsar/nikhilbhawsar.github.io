@@ -1,74 +1,171 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nikhil Bhawsar | Portfolio</title>
-  <link rel="stylesheet" href="assets/css/style.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nikhil Bhawsar - iOS Developer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-  <header>
-    <h1 class="hero-title">Hi, I'm Nikhil Bhawsar</h1>
-    <p class="hero-subtitle">Software Developer | Tech Enthusiast | Problem Solver</p>
-    <ul class="social-list">
-      <li><a href="https://github.com/nikhilbhawsar" target="_blank"><i class="fab fa-github"></i></a></li>
-      <li><a href="https://www.linkedin.com/in/leem2714/" target="_blank"><i class="fab fa-linkedin"></i></a></li>
-    </ul>
-  </header>
+    <div class="container">
+        <header class="hero-section">
+            <div class="hero-content">
+                <img src="assets/img/profile.jpg" alt="Nikhil Bhawsar" class="profile-picture"
+                     onerror="this.src='https://avatars.githubusercontent.com/nikhilbhawsar'">
+                <h1>Nikhil Bhawsar</h1>
+                <p class="tagline">iOS Developer | Crafting Delightful Apple Experiences</p>
+                <div class="social-links">
+                    <!-- TODO: apna email daalo -->
+                    <a href="mailto:your-email@example.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    <a href="https://www.linkedin.com/in/leem2714/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/nikhilbhawsar" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="assets/docs/Nikhil_Bhawsar_Resume.pdf" target="_blank" aria-label="Resume"><i class="fas fa-file-pdf"></i></a>
+                </div>
+            </div>
+        </header>
 
-  <main>
-    <section class="about">
-      <h2>About Me</h2>
-      <p>
-        I'm a passionate software developer with experience in building web applications using JavaScript, Python, and modern frameworks like React and Node.js. I enjoy solving complex problems and continuously learning new technologies.
-      </p>
-    </section>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+            </ul>
+        </nav>
 
-    <section class="skills">
-      <h2>Skills</h2>
-      <ul>
-        <li>JavaScript</li>
-        <li>Python</li>
-        <li>React</li>
-        <li>Node.js</li>
-        <li>MongoDB</li>
-        <li>Git & GitHub</li>
-      </ul>
-    </section>
+        <main>
+            <section id="about" class="content-section">
+                <h2 class="section-title"><span>About Me</span></h2>
+                <!-- TODO: apne hisaab se edit karo -->
+                <p>iOS Developer at Adobe, based in Noida, with a passion for building high-quality, performant apps for the Apple ecosystem. Experienced in Swift, UIKit, and SwiftUI, with a strong focus on clean architecture, smooth user experiences, and writing maintainable, testable code.</p>
+            </section>
 
-    <section class="projects">
-      <h2>Projects</h2>
-      <ul>
-        <li>
-          <strong><a href="https://github.com/nikhilbhawsar/portfolio-site">Portfolio Site</a></strong> – A responsive personal website built with HTML/CSS/JS.
-        </li>
-        <li>
-          <strong><a href="https://github.com/nikhilbhawsar/task-manager-api">Task Manager API</a></strong> – RESTful API built with Node.js and MongoDB.
-        </li>
-      </ul>
-    </section>
+            <section id="experience" class="content-section">
+                <h2 class="section-title"><span>Experience</span></h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-icon"><i class="fas fa-briefcase"></i></div>
+                        <div class="timeline-content">
+                            <h3>iOS Developer</h3>
+                            <p class="company-date"><strong>ADOBE</strong>, Noida | TODO - Present</p>
+                            <ul>
+                                <!-- TODO: apne actual points likho -->
+                                <li>Developed and maintained features for iOS applications using <strong>Swift</strong> and <strong>UIKit</strong>.</li>
+                                <li>Collaborated with cross-functional teams to ship high-quality, performant releases.</li>
+                                <li>Focused on clean architecture (<strong>MVVM</strong>), unit testing, and code quality.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- TODO: pichli companies ke liye yeh block copy karke add karo -->
+                    <div class="timeline-item">
+                        <div class="timeline-icon"><i class="fas fa-briefcase"></i></div>
+                        <div class="timeline-content">
+                            <h3>TODO: Previous Role</h3>
+                            <p class="company-date"><strong>TODO COMPANY</strong>, City | Year - Year</p>
+                            <ul>
+                                <li>TODO: responsibility / achievement.</li>
+                                <li>Technologies: Swift, Objective-C, Xcode.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
 
-    <section class="contact">
-      <h2>Contact Me</h2>
-      <form action="https://formspree.io/f/your-form-id" method="POST">
-        <input type="text" name="name" placeholder="Your Name" required />
-        <input type="email" name="email" placeholder="Your Email" required />
-        <textarea name="message" placeholder="Your Message" required></textarea>
-        <button type="submit">Send Message</button>
-      </form>
-    </section>
+            <section id="skills" class="content-section">
+                <h2 class="section-title"><span>Skills</span></h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h4>Languages</h4>
+                        <div class="skills-tags">
+                            <span>Swift</span><span>Objective-C</span><span>C</span><span>Python</span><span>SQL</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h4>Frameworks & Libraries</h4>
+                        <div class="skills-tags">
+                            <span>UIKit</span><span>SwiftUI</span><span>Combine</span><span>Core Data</span><span>AVFoundation</span><span>MapKit</span><span>XCTest</span><span>Alamofire</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h4>Tools & Platforms</h4>
+                        <div class="skills-tags">
+                            <span>Xcode</span><span>Git</span><span>CocoaPods</span><span>Swift Package Manager</span><span>Fastlane</span><span>Instruments</span><span>TestFlight</span><span>Firebase</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h4>Concepts & Methodologies</h4>
+                        <div class="skills-tags">
+                            <span>MVVM</span><span>VIPER</span><span>Coordinator</span><span>Design Patterns</span><span>Memory Management</span><span>GCD / Multithreading</span><span>Auto Layout</span><span>RESTful APIs</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
 
-    <section class="resume">
-      <h2>Resume</h2>
-      <a href="assets/docs/Nikhil_Bhawsar_Resume.pdf" download>Download Resume</a>
-    </section>
-  </main>
+            <section id="projects" class="content-section">
+                <h2 class="section-title"><span>Projects</span></h2>
+                <div class="achievements-grid">
+                    <div class="achievement-card card">
+                        <div class="card-header">
+                            <i class="fab fa-github card-icon"></i>
+                            <h4>TODO: Project Name</h4>
+                        </div>
+                        <div class="card-body">
+                            <p>TODO: short description. <a href="https://github.com/nikhilbhawsar" target="_blank">View on GitHub</a></p>
+                        </div>
+                    </div>
+                    <div class="achievement-card card">
+                        <div class="card-header">
+                            <i class="fas fa-mobile-screen card-icon"></i>
+                            <h4>TODO: App Name</h4>
+                        </div>
+                        <div class="card-body">
+                            <p>TODO: short description of the app and your role.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
 
-  <footer>
-    <p>&copy; 2025 Nikhil Bhawsar</p>
-  </footer>
+            <section id="education" class="content-section">
+                <h2 class="section-title"><span>Education</span></h2>
+                <div class="education-entry card">
+                    <div class="card-header">
+                        <i class="fas fa-graduation-cap card-icon"></i>
+                        <h3>TODO: Degree - College Name</h3>
+                    </div>
+                    <div class="card-body">
+                        <p><strong>Graduation Year:</strong> TODO</p>
+                        <p><strong>Relevant Coursework:</strong> Data Structures, Algorithms, Operating Systems, Computer Networks.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
 
-  <script src="assets/js/script.js"></script>
+        <footer>
+            <p>&copy; <span id="currentYear"></span> Nikhil Bhawsar. All Rights Reserved.</p>
+        </footer>
+    </div>
+
+    <script>
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+        // Reveal-on-scroll + active nav highlighting
+        const sections = document.querySelectorAll('.content-section');
+        const navLinks = document.querySelectorAll('.main-nav a');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = 1;
+                    entry.target.style.transform = 'translateY(0)';
+                    const id = entry.target.getAttribute('id');
+                    navLinks.forEach(l =>
+                        l.classList.toggle('active', l.getAttribute('href') === '#' + id));
+                }
+            });
+        }, { threshold: 0.2 });
+        sections.forEach(s => observer.observe(s));
+    </script>
 </body>
 </html>
